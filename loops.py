@@ -1,30 +1,30 @@
 
-""" for i in range(1, 11):
+ for i in range(1, 11):
     print(i)
     
 for i in range(1, 20):
     if i % 2 == 0:
-        print(i) """
+        print(i) 
         
-""" n = int(input("Enter a number: "))
+ n = int(input("Enter a number: "))
 total = 0
 for i in range(1, n):
     total += i
-print(total) """
+print(total) 
 
-""" n = int(input("enter a number to print its multiplication table: "))
+ n = int(input("enter a number to print its multiplication table: "))
 for i in range(1, 11):
     print(n, "x", i, "=", n * i)
     
 p = input("Enter a word: ")
-print(p[::-1]) """
+print(p[::-1]) 
 
-""" p = input("Enter a string: ")
+ p = input("Enter a string: ")
 for i in p:
     if i in 'aeiouAEIOU':
-        print(i) """
+        print(i) 
         
-""" s = input("Enter a string: ")
+ s = input("Enter a string: ")
 dict = {}
 
 for i in s:
@@ -33,7 +33,7 @@ for i in s:
     else:
         dict[i] += 1
         
-print(dict) """
+print(dict) 
 
 a = input("enter a string: ")
 for i in a:
